@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEL 009 | المختبر الرقمي</title>
+<style>
+:root{--bg:#081a18;--panel:#102c28;--line:#28685c;--gold:#f2c56b;--mint:#a9e8d2;--text:#effaf5}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#17463d,#071715 65%);color:var(--text);font-family:Tahoma,Arial,sans-serif}
+header{text-align:center;padding:25px 14px 18px}header h1{margin:0;color:var(--gold);font-size:clamp(23px,5vw,36px)}header p{margin:9px 0;color:#c5ded5}.credit{color:var(--gold);font-weight:bold;margin-top:12px}
+nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:0 12px 20px}button,select{font:inherit;border:2px solid #498b7c;border-radius:12px;padding:14px 18px;background:#163e35;color:white;cursor:pointer;font-weight:bold;font-size:17px;min-height:48px}button:focus-visible,select:focus-visible,input:focus-visible{outline:4px solid #ffd166;outline-offset:3px}.module label,.switch{font-size:18px}.note,.intro{font-size:17px;line-height:1.9}.truth th,.truth td{font-size:17px;padding:12px}.result{font-size:34px}#gate{background:#fff;color:#000;border:2px solid #111}#gate option{background:#fff;color:#000}button.active,button:hover{background:#a36d2d;border-color:var(--gold)}
+main{max-width:1200px;margin:auto;padding:0 12px 35px}.panel{background:#0d2824;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 12px 35px #0005}.hidden{display:none}.intro{text-align:center;color:#c8e3d8;margin:0 0 16px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.choice{padding:22px;text-align:center;border-radius:16px;background:linear-gradient(145deg,#16483d,#0b2823);border:1px solid #347a69}.choice h2{color:var(--gold);margin-top:0}.choice p{line-height:1.8;color:#d4e8df}.choice button{width:100%;margin-top:8px}
+iframe{width:100%;height: min(82vh,900px);min-height:600px;border:0;border-radius:12px;background:#24180f}.topline{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}.topline h2{color:var(--gold);margin:0}.newgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.module{background:#143630;border:1px solid #347a69;border-radius:14px;padding:16px}.module h3{margin-top:0;color:var(--mint)}.switches{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0}.switch{display:flex;align-items:center;gap:8px;background:#0b211e;padding:12px;border-radius:10px}.switch input{width:22px;height:22px;accent-color:#e4b45c}.result{font-size:30px;font-weight:bold;text-align:center;color:var(--gold);padding:16px;background:#071a17;border-radius:12px}.truth{width:100%;border-collapse:collapse;text-align:center;margin-top:12px}.truth th,.truth td{padding:9px;border-bottom:1px solid #28574e}.truth th{color:var(--gold)}.note{color:#b8d7ca;line-height:1.8;font-size:14px}.back{margin-bottom:14px}
+@media(max-width:600px){iframe{min-height:680px}.panel{padding:12px}}
+</style></head><body>
+<header><h1>Digital Electronic Lab – DEL 009</h1><p>مختبر الإلكترونيات الرقمية التفاعلي</p><div class="credit">إعداد الطالب المهندس سيف فارس خلف</div></header>
+<nav><button id="homeBtn" class="active" onclick="show('home')">الرئيسية</button><button id="oldBtn" onclick="show('old')">المختبر القديم</button><button id="newBtn" onclick="show('new')">المختبر المطوّر</button></nav>
+<main>
+<section id="home" class="panel"><p class="intro">اختار المختبر الذي تريد العمل عليه. المختبر القديم محفوظ كما هو، والجديد موجود بقسم مستقل.</p><div class="cards">
+<div class="choice"><h2>المختبر القديم</h2><p>نفس لوحة DEL 009 السابقة، مع المفاتيح والبوابات والدوائر والتوصيلات الموجودة.</p><button onclick="show('old')">فتح المختبر القديم</button></div>
+<div class="choice"><h2>المختبر المطوّر</h2><p>واجهة جديدة للتدريب على البوابات المنطقية، تغيير المدخلات، مشاهدة الخرج وجدول الحقيقة.</p><button onclick="show('new')">فتح المختبر المطوّر</button></div>
+</div></section>
+<section id="old" class="panel hidden"><div class="topline"><h2>المختبر القديم – DEL 009</h2><button class="back" onclick="show('home')">رجوع للرئيسية</button></div><iframe title="المختبر القديم DEL 009" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, viewport-fit=cover&quot;&gt;
+&lt;meta name=&quot;claude:search&quot; content=&quot;Digital electronics lab simulator modeled on the DEL 009 trainer. Wire logic gates, flip-flops, comparators, adders, decoders and seven-segment displays. Arabic interface.&quot;&gt;
+&lt;title&gt;Digital Electronic Lab – DEL 009&lt;/title&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+body{margin:0;background:#2a1c10;color:#f3f7f4;font-family:&#x27;Tajawal&#x27;,Tahoma,sans-serif;padding:env(safe-area-inset-top,0px) 8px env(safe-area-inset-bottom,0px)}
+.credit{max-width:1000px;margin:12px auto;padding:12px;text-align:center;border:1px solid #d8b77a;border-radius:10px;background:linear-gradient(#1e140b,#110b06)}
+.credit b{display:block;font-size:clamp(18px,3.5vw,26px);color:#f0c35c}
+.credit span{color:#d9b77a;font-size:13px;direction:ltr;display:block}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px}
+button,select{font-family:inherit;font-weight:700;font-size:16px;color:#fff;background:#2f4a3e;border:2px solid #6b8c7c;border-radius:9px;padding:10px 12px;min-height:44px;cursor:pointer}button:focus-visible,select:focus-visible{outline:4px solid #ffd166;outline-offset:3px}
+button.on{background:#a56c29}
+button:focus-visible,select:focus-visible{outline:3px solid #f1c47f}
+.hint{text-align:center;font-size:16px;color:#fff;min-height:24px;margin:8px;line-height:1.7}
+.wrap{max-width:1200px;margin:auto;background:linear-gradient(#b58b5d,#9b7447);border:8px solid #6e4b28;border-radius:18px;padding:6px;overflow:hidden}
+svg{display:block;width:100%;height:auto;touch-action:manipulation;user-select:none;border-radius:8px;background:linear-gradient(135deg,#0a6e4d,#065a40)}
+text{font-family:Tahoma,Arial,sans-serif;fill:#eafff2}
+.port{cursor:pointer;touch-action:manipulation}.port:hover{stroke:#fff;stroke-width:4}.port.out,.port.in{r:11px;stroke-width:3}.port.out{filter:drop-shadow(0 0 3px #ffe28a)}.port.in{filter:drop-shadow(0 0 3px #8bdcff)}
+.port.out{fill:#f1d36d}.port.in{fill:#68bce8}
+.wire{fill:none;stroke-width:6;stroke-linecap:round;cursor:pointer;pointer-events:stroke}.wire:hover{stroke-width:10}
+.foot{max-width:1000px;margin:14px auto 24px;text-align:center;color:#d9b77a;font-size:13px}
+@media (orientation:landscape) and (max-height:500px){
+.credit{margin:4px auto;padding:6px}.credit b{font-size:15px}.credit span{display:none}
+.toolbar{margin:4px}.toolbar button,.toolbar select{padding:4px 7px;font-size:12px}
+.hint{display:none}.foot{display:none}
+.wrap{padding:2px;border-width:4px}
+svg{width:auto;height:calc(100vh - 130px);min-height:200px;max-width:100%;margin:0 auto}
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;div class=&quot;credit&quot; role=&quot;note&quot;&gt;
+  &lt;b&gt;إعداد الطالب المهندس سيف فارس خلف&lt;/b&gt;
+  &lt;span&gt;Prepared by: Student Engineer Saif Fares Khalaf&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;toolbar&quot;&gt;
+  &lt;button id=&quot;powerBtn&quot; class=&quot;on&quot;&gt;⏻ الطاقة: تشغيل&lt;/button&gt;
+  &lt;button id=&quot;runBtn&quot; class=&quot;on&quot;&gt;▶ تشغيل المحاكاة&lt;/button&gt;
+  &lt;button id=&quot;stopBtn&quot;&gt;Ⅱ إيقاف&lt;/button&gt;
+  &lt;select id=&quot;freq&quot; aria-label=&quot;تردد مولد النبضات&quot;&gt;
+    &lt;option&gt;1 Hz&lt;/option&gt;&lt;option&gt;10 Hz&lt;/option&gt;&lt;option&gt;100 Hz&lt;/option&gt;
+    &lt;option&gt;1 KHz&lt;/option&gt;&lt;option&gt;10 KHz&lt;/option&gt;&lt;option&gt;100 KHz&lt;/option&gt;
+  &lt;/select&gt;
+  &lt;button id=&quot;pulseBtn&quot;&gt;نبضة CLK يدوية&lt;/button&gt;
+  &lt;button id=&quot;clearBtn&quot;&gt;مسح الأسلاك&lt;/button&gt;
+  &lt;button id=&quot;resetBtn&quot;&gt;إعادة ضبط&lt;/button&gt;
+&lt;/div&gt;
+&lt;div class=&quot;hint&quot; id=&quot;status&quot;&gt;للتوصيل بسهولة: اضغط الدائرة الصفراء (خرج)، ثم الدائرة الزرقاء (دخل). الدوائر أصبحت أكبر وأسهل للمس. اضغط على السلك لحذفه.&lt;/div&gt;
+
+&lt;div class=&quot;wrap&quot;&gt;
+  &lt;svg id=&quot;lab&quot; viewBox=&quot;0 0 1200 900&quot; role=&quot;application&quot; aria-label=&quot;لوحة مختبر الإلكترونيات الرقمية DEL 009&quot;&gt;&lt;/svg&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;foot&quot;&gt;إعداد الطالب المهندس سيف فارس خلف · Prepared by Student Engineer Saif Fares Khalaf&lt;/div&gt;
+
+&lt;script&gt;
+const $=id=&gt;document.getElementById(id);
+const NS=&#x27;http://www.w3.org/2000/svg&#x27;, svg=$(&#x27;lab&#x27;);
+const COL=[&#x27;#ffcf55&#x27;,&#x27;#5dd6ff&#x27;,&#x27;#ff7a7a&#x27;,&#x27;#b8a0ff&#x27;,&#x27;#9dffb0&#x27;];
+const GF={AND:(a,b)=&gt;a&amp;b,OR:(a,b)=&gt;a|b,NOT:a=&gt;1-a,NAND:(a,b)=&gt;1-(a&amp;b),NOR:(a,b)=&gt;1-(a|b),XOR:(a,b)=&gt;a^b};
+const bits=(g,p)=&gt;[0,1,2,3].reduce((s,i)=&gt;s+(g(p+i)&lt;&lt;i),0);
+const BLK={
+  CMP:{fn:g=&gt;{const a=bits(g,&#x27;A&#x27;),b=bits(g,&#x27;B&#x27;);return{GT:+(a&gt;b),EQ:+(a===b),LT:+(a&lt;b)};}},
+  ADD:{fn:g=&gt;{let s=g(&#x27;CIN&#x27;);const o={};for(let i=0;i&lt;4;i++){const t=g(&#x27;A&#x27;+i)+g(&#x27;B&#x27;+i)+s;o[&#x27;S&#x27;+i]=t&amp;1;s=t&gt;&gt;1;}o.COUT=s;return o;}},
+  DEC:{fn:g=&gt;{const n=g(&#x27;A&#x27;)+2*g(&#x27;B&#x27;)+4*g(&#x27;C&#x27;)+8*g(&#x27;D&#x27;);const o={};for(let i=0;i&lt;10;i++)o[&#x27;Y&#x27;+i]=+(n===i);return o;}},
+  ENC:{fn:g=&gt;{let n=0;for(let i=0;i&lt;10;i++)if(g(&#x27;I&#x27;+i))n=i;return{A:n&amp;1,B:(n&gt;&gt;1)&amp;1,C:(n&gt;&gt;2)&amp;1,D:(n&gt;&gt;3)&amp;1};}}
+};
+const range=(p,n)=&gt;Array.from({length:n},(_,i)=&gt;p+i);
+
+let power=true, running=true, wires=[], V={}, pending=null, pulses=0, timer=null;
+const comps=[];
+function mk(o){const c=Object.assign({s:0,q:0,pc:0,ins:{},outs:{}},o);c.id=&#x27;c&#x27;+comps.length;comps.push(c);return c;}
+
+// --- Layout: switches left, LEDs right, gates centre, flip-flops, blocks and displays bottom
+for(let i=0;i&lt;12;i++) mk({t:&#x27;sw&#x27;,label:&#x27;SW&#x27;+(i+1),x:20,y:60+i*36,w:40,h:26,outs:{Q:[46,13]}});
+for(let i=0;i&lt;12;i++) mk({t:&#x27;led&#x27;,label:&#x27;LED&#x27;+(i+1),x:1120,y:60+i*36,w:40,h:26,ins:{in:[-6,13]}});
+[[&#x27;AND&#x27;,8],[&#x27;OR&#x27;,8],[&#x27;NOT&#x27;,12],[&#x27;NAND&#x27;,8],[&#x27;NOR&#x27;,8],[&#x27;XOR&#x27;,4]].forEach(([k,n],col)=&gt;{
+  for(let r=0;r&lt;n;r++){
+    const ins=k===&#x27;NOT&#x27;?{A:[-6,14]}:{A:[-6,8],B:[-6,20]};
+    mk({t:&#x27;gate&#x27;,k,label:k,x:250+col*115,y:50+r*34,w:56,h:28,ins,outs:{Y:[62,14]}});
+  }
+});
+for(let i=0;i&lt;4;i++) mk({t:&#x27;ff&#x27;,k:&#x27;JK&#x27;,label:&#x27;JK&#x27;,x:250+i*110,y:500,w:90,h:66,
+  ins:{J:[-6,16],K:[-6,36],CLK:[-6,56]},outs:{Q:[96,16],Qn:[96,56]}});
+for(let i=0;i&lt;4;i++) mk({t:&#x27;ff&#x27;,k:&#x27;D&#x27;,label:&#x27;D&#x27;,x:690+i*110,y:500,w:90,h:66,
+  ins:{D:[-6,20],CLK:[-6,50]},outs:{Q:[96,20],Qn:[96,50]}});
+mk({t:&#x27;clk&#x27;,label:&#x27;CLK&#x27;,x:20,y:500,w:40,h:26,outs:{Q:[46,13]}});
+function blk(k,x,y,ins,outs,w,label){
+  const h=Math.max(ins.length,outs.length)*15+26, I={}, O={};
+  ins.forEach((n,i)=&gt;I[n]=[-6,18+i*15]); outs.forEach((n,i)=&gt;O[n]=[w+6,18+i*15]);
+  mk({t:&#x27;blk&#x27;,k,label,x,y,w,h,ins:I,outs:O});
+}
+blk(&#x27;CMP&#x27;,40,640,[...range(&#x27;A&#x27;,4).map(i=&gt;&#x27;A&#x27;+i),...range(&#x27;B&#x27;,4).map(i=&gt;&#x27;B&#x27;+i)],[&#x27;GT&#x27;,&#x27;EQ&#x27;,&#x27;LT&#x27;],150,&#x27;4-bit Comparator&#x27;);
+blk(&#x27;ADD&#x27;,230,640,[&#x27;CIN&#x27;,...range(&#x27;A&#x27;,4).map(i=&gt;&#x27;A&#x27;+i),...range(&#x27;B&#x27;,4).map(i=&gt;&#x27;B&#x27;+i)],[&#x27;S0&#x27;,&#x27;S1&#x27;,&#x27;S2&#x27;,&#x27;S3&#x27;,&#x27;COUT&#x27;],150,&#x27;4-bit Full Adder&#x27;);
+blk(&#x27;DEC&#x27;,420,640,[&#x27;A&#x27;,&#x27;B&#x27;,&#x27;C&#x27;,&#x27;D&#x27;],range(&#x27;Y&#x27;,10).map(i=&gt;&#x27;Y&#x27;+i),150,&#x27;BCD → Decimal&#x27;);
+blk(&#x27;ENC&#x27;,610,640,range(&#x27;I&#x27;,10).map(i=&gt;&#x27;I&#x27;+i),[&#x27;A&#x27;,&#x27;B&#x27;,&#x27;C&#x27;,&#x27;D&#x27;],150,&#x27;Decimal → BCD&#x27;);
+mk({t:&#x27;seg&#x27;,label:&#x27;7-Seg 1&#x27;,x:800,y:640,w:150,h:100,ins:{b0:[-6,20],b1:[-6,40],b2:[-6,60],b3:[-6,80]}});
+mk({t:&#x27;seg&#x27;,label:&#x27;7-Seg 2&#x27;,x:980,y:640,w:150,h:100,ins:{b0:[-6,20],b1:[-6,40],b2:[-6,60],b3:[-6,80]}});
+
+// --- Simulation
+function getIn(c,n){
+  if(!power)return 0;
+  const w=wires.find(w=&gt;w.to===c.id+&#x27;.&#x27;+n);
+  return w?(V[w.from]||0):0;
+}
+function step(){
+  if(!power){for(const k in V)V[k]=0;return;}
+  for(let it=0;it&lt;60;it++){
+    let ch=false;
+    for(const c of comps){
+      let o={};
+      if(c.t===&#x27;sw&#x27;||c.t===&#x27;clk&#x27;) o={Q:c.s};
+      else if(c.t===&#x27;gate&#x27;){const f=GF[c.k];o={Y:c.k===&#x27;NOT&#x27;?f(getIn(c,&#x27;A&#x27;)):f(getIn(c,&#x27;A&#x27;),getIn(c,&#x27;B&#x27;))};}
+      else if(c.t===&#x27;ff&#x27;){
+        const clk=getIn(c,&#x27;CLK&#x27;);
+        if(clk&amp;&amp;!c.pc){
+          if(c.k===&#x27;D&#x27;) c.q=getIn(c,&#x27;D&#x27;);
+          else{const J=getIn(c,&#x27;J&#x27;),K=getIn(c,&#x27;K&#x27;);if(J&amp;&amp;K)c.q^=1;else if(J)c.q=1;else if(K)c.q=0;}
+          ch=true;
+        }
+        c.pc=clk; o={Q:c.q,Qn:c.q^1};
+      }
+      else if(c.t===&#x27;blk&#x27;) o=BLK[c.k].fn(n=&gt;getIn(c,n));
+      for(const k in o){const key=c.id+&#x27;.&#x27;+k;if(V[key]!==o[k]){V[key]=o[k];ch=true;}}
+    }
+    if(!ch)break;
+  }
+}
+function pulse(){
+  if(!power)return;
+  const clk=comps.find(c=&gt;c.t===&#x27;clk&#x27;);
+  clk.s=1;step();clk.s=0;step();
+  pulses++;$(&#x27;status&#x27;).textContent=&#x27;نبضات CLK: &#x27;+pulses;
+  render();
+}
+
+// --- Drawing
+function pos(key){
+  const [cid,n]=key.split(&#x27;.&#x27;);const c=comps.find(c=&gt;c.id===cid);if(!c)return null;
+  const p=c.ins[n]||c.outs[n];return p?[c.x+p[0],c.y+p[1]]:null;
+}
+function port(c,n,p,d){
+  const x=c.x+p[0],y=c.y+p[1];
+  const lx=d===&#x27;in&#x27;?x+9:x-9, anc=d===&#x27;in&#x27;?&#x27;start&#x27;:&#x27;end&#x27;;
+  return `&lt;circle class=&quot;port ${d}&quot; data-p=&quot;${c.id}.${n}&quot; data-d=&quot;${d}&quot; cx=&quot;${x}&quot; cy=&quot;${y}&quot; r=&quot;11&quot; stroke=&quot;#000&quot; stroke-width=&quot;2.5&quot;/&gt;`+
+         `&lt;text x=&quot;${lx}&quot; y=&quot;${y+4}&quot; font-size=&quot;9&quot; text-anchor=&quot;${anc}&quot;&gt;${n}&lt;/text&gt;`;
+}
+function compSVG(c){
+  let fill={sw:&#x27;#0c1f17&#x27;,clk:&#x27;#1b2e28&#x27;,gate:&#x27;#d6e4dc&#x27;,ff:&#x27;#2c4a40&#x27;,blk:&#x27;#e8efe9&#x27;,seg:&#x27;#111&#x27;}[c.t];
+  if(c.t===&#x27;led&#x27;) fill=(power&amp;&amp;getIn(c,&#x27;in&#x27;))?&#x27;#ff3333&#x27;:&#x27;#3a1111&#x27;;
+  let s=`&lt;g data-c=&quot;${c.id}&quot;&gt;&lt;rect x=&quot;${c.x}&quot; y=&quot;${c.y}&quot; width=&quot;${c.w}&quot; height=&quot;${c.h}&quot; rx=&quot;5&quot; fill=&quot;${fill}&quot; stroke=&quot;#04110b&quot; stroke-width=&quot;2&quot;/&gt;`;
+  const dark=(c.t===&#x27;gate&#x27;||c.t===&#x27;blk&#x27;);
+  let lab=c.label;
+  if(c.t===&#x27;sw&#x27;) lab=c.label+&#x27; : &#x27;+c.s;
+  if(c.t===&#x27;ff&#x27;) lab=c.label+&#x27; FF  Q=&#x27;+c.q;
+  if(c.t===&#x27;seg&#x27;){
+    const v=[0,1,2,3].reduce((a,i)=&gt;a+(getIn(c,&#x27;b&#x27;+i)&lt;&lt;i),0).toString(16).toUpperCase();
+    s+=`&lt;text x=&quot;${c.x+c.w/2}&quot; y=&quot;${c.y+c.h/2+16}&quot; text-anchor=&quot;middle&quot; font-size=&quot;46&quot; font-weight=&quot;900&quot; fill=&quot;#ff4545&quot;&gt;${power?v:&#x27;0&#x27;}&lt;/text&gt;`;
+    lab=c.label;
+  }
+  if(lab) s+=`&lt;text x=&quot;${c.x+c.w/2}&quot; y=&quot;${c.y+(c.t===&#x27;blk&#x27;?13:c.h/2+4)}&quot; text-anchor=&quot;middle&quot; font-size=&quot;${c.t===&#x27;blk&#x27;?11:12}&quot; font-weight=&quot;700&quot; fill=&quot;${dark?&#x27;#0b1a14&#x27;:&#x27;#eafff2&#x27;}&quot;&gt;${lab}&lt;/text&gt;`;
+  for(const n in c.ins) s+=port(c,n,c.ins[n],&#x27;in&#x27;);
+  for(const n in c.outs) s+=port(c,n,c.outs[n],&#x27;out&#x27;);
+  return s+&#x27;&lt;/g&gt;&#x27;;
+}
+function render(){
+  let h=`&lt;text x=&quot;600&quot; y=&quot;30&quot; text-anchor=&quot;middle&quot; font-size=&quot;22&quot; font-weight=&quot;900&quot;&gt;DEL 009 — Digital Electronic Lab&lt;/text&gt;`;
+  wires.forEach((w,i)=&gt;{
+    const a=pos(w.from),b=pos(w.to);if(!a||!b)return;
+    const on=power&amp;&amp;V[w.from];
+    h+=`&lt;path class=&quot;wire&quot; data-w=&quot;${i}&quot; d=&quot;M${a[0]} ${a[1]} C${a[0]+60} ${a[1]} ${b[0]-60} ${b[1]} ${b[0]} ${b[1]}&quot; stroke=&quot;${on?&#x27;#ff3d3d&#x27;:COL[i%5]}&quot;/&gt;`;
+  });
+  comps.forEach(c=&gt;h+=compSVG(c));
+  if(pending){const a=pos(pending);if(a)h+=`&lt;line x1=&quot;${a[0]}&quot; y1=&quot;${a[1]}&quot; x2=&quot;${lastX}&quot; y2=&quot;${lastY}&quot; stroke=&quot;#fff&quot; stroke-dasharray=&quot;6 4&quot; stroke-width=&quot;3&quot;/&gt;`;}
+  svg.innerHTML=h;
+  $(&#x27;powerBtn&#x27;).textContent=power?&#x27;⏻ الطاقة: تشغيل&#x27;:&#x27;⏻ الطاقة: إيقاف&#x27;;
+  $(&#x27;powerBtn&#x27;).classList.toggle(&#x27;on&#x27;,power);
+  $(&#x27;runBtn&#x27;).classList.toggle(&#x27;on&#x27;,running);
+  $(&#x27;stopBtn&#x27;).classList.toggle(&#x27;on&#x27;,!running);
+}
+
+// --- Interaction
+let lastX=0,lastY=0;
+function svgPt(e){const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;const q=p.matrixTransform(svg.getScreenCTM().inverse());return q;}
+svg.addEventListener(&#x27;pointermove&#x27;,e=&gt;{if(pending){const q=svgPt(e);lastX=q.x;lastY=q.y;render();}});
+svg.addEventListener(&#x27;click&#x27;,e=&gt;{
+  const t=e.target;
+  if(t.dataset&amp;&amp;t.dataset.p){
+    if(!power)return;
+    const key=t.dataset.p,d=t.dataset.d;
+    if(!pending){ if(d===&#x27;out&#x27;){pending=key;$(&#x27;status&#x27;).textContent=&#x27;ممتاز! اختر الآن الدائرة الزرقاء عند مدخل البوابة أو العنصر.&#x27;;} else {$(&#x27;status&#x27;).textContent=&#x27;ابدأ من دائرة صفراء (خرج)، ثم اختر دائرة زرقاء (دخل).&#x27;;} }
+    else if(d===&#x27;in&#x27;){
+      wires=wires.filter(w=&gt;w.to!==key);
+      wires.push({from:pending,to:key});pending=null;
+      $(&#x27;status&#x27;).textContent=&#x27;تم توصيل السلك.&#x27;;
+    } else { pending=null; $(&#x27;status&#x27;).textContent=&#x27;أُلغي التوصيل. ابدأ من جديد بالضغط على دائرة صفراء.&#x27;; }
+    step();render();return;
+  }
+  if(t.dataset&amp;&amp;t.dataset.w!==undefined){
+    wires.splice(+t.dataset.w,1);pending=null;step();render();
+    $(&#x27;status&#x27;).textContent=&#x27;تم حذف السلك.&#x27;;return;
+  }
+  const g=t.closest&amp;&amp;t.closest(&#x27;[data-c]&#x27;);
+  if(g){
+    const c=comps.find(x=&gt;x.id===g.dataset.c);
+    if(c.t===&#x27;sw&#x27;&amp;&amp;power){c.s^=1;}
+    else if(c.t===&#x27;clk&#x27;){pulse();return;}
+  }
+  pending=null;step();render();
+});
+
+// --- Controls
+function restartClock(){
+  clearInterval(timer);
+  if(!running)return;
+  const f={&#x27;1 Hz&#x27;:1,&#x27;10 Hz&#x27;:10,&#x27;100 Hz&#x27;:100,&#x27;1 KHz&#x27;:1000,&#x27;10 KHz&#x27;:10000,&#x27;100 KHz&#x27;:100000}[$(&#x27;freq&#x27;).value];
+  timer=setInterval(pulse,Math.max(50,1000/f));
+}
+$(&#x27;powerBtn&#x27;).onclick=()=&gt;{power=!power;if(!power)pending=null;step();render();};
+$(&#x27;runBtn&#x27;).onclick=()=&gt;{running=true;restartClock();render();};
+$(&#x27;stopBtn&#x27;).onclick=()=&gt;{running=false;restartClock();render();};
+$(&#x27;freq&#x27;).onchange=restartClock;
+$(&#x27;pulseBtn&#x27;).onclick=pulse;
+$(&#x27;clearBtn&#x27;).onclick=()=&gt;{wires=[];pending=null;step();render();$(&#x27;status&#x27;).textContent=&#x27;تم مسح كل الأسلاك.&#x27;;};
+$(&#x27;resetBtn&#x27;).onclick=()=&gt;{
+  comps.forEach(c=&gt;{if(c.t===&#x27;sw&#x27;)c.s=0;if(c.t===&#x27;ff&#x27;){c.q=0;c.pc=0;}});
+  pulses=0;pending=null;step();render();$(&#x27;status&#x27;).textContent=&#x27;تمت إعادة الضبط.&#x27;;
+};
+
+step();render();restartClock();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section id="new" class="panel hidden"><div class="topline"><h2>المختبر المطوّر – Digital Logic Trainer</h2><button class="back" onclick="show('home')">رجوع للرئيسية</button></div>
+<p class="note">غيّر قيم A و B واختر البوابة حتى تشاهد الخرج مباشرة. هذا القسم تدريب منطقي مستقل، ولا يغيّر المختبر القديم.</p>
+<div class="newgrid"><div class="module"><h3>لوحة التحكم</h3><label for="gate">اختيار البوابة:</label><br><select id="gate" onchange="updateLab()"><option>AND</option><option>OR</option><option>NOT</option><option>NAND</option><option>NOR</option><option>XOR</option></select>
+<div class="switches"><label class="switch">A <input id="a" type="checkbox" onchange="updateLab()"></label><label class="switch" id="bwrap">B <input id="b" type="checkbox" onchange="updateLab()"></label></div><div class="result" id="out">Y = 0</div></div>
+<div class="module"><h3>شرح سريع</h3><p id="explain" class="note">AND: يكون الخرج 1 عندما يكون المدخلان A و B يساويان 1.</p><p class="note">A و B: مداخل (Inputs)<br>Y: خرج (Output)<br>0: LOW — 1: HIGH</p></div></div>
+<div class="module" style="margin-top:14px"><h3>جدول الحقيقة – Truth Table</h3><table class="truth"><thead><tr><th>A</th><th>B</th><th>Y</th></tr></thead><tbody id="truth"></tbody></table></div>
+</section>
+</main>
+<script>
+function show(id){['home','old','new'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));['homeBtn','oldBtn','newBtn'].forEach((x,i)=>document.getElementById(x).classList.toggle('active',['home','old','new'][i]===id));window.scrollTo(0,0)}
+const descriptions={AND:'AND: الخرج 1 فقط إذا كان A و B كلاهما 1.',OR:'OR: الخرج 1 إذا كان أحد المدخلين على الأقل 1.',NOT:'NOT: يعكس قيمة المدخل A؛ إذا كان 0 يصبح 1 والعكس.',NAND:'NAND: عكس بوابة AND.',NOR:'NOR: عكس بوابة OR.',XOR:'XOR: الخرج 1 عندما تختلف قيمة A عن B.'};
+function calc(g,a,b){switch(g){case'AND':return a&b;case'OR':return a|b;case'NOT':return 1-a;case'NAND':return 1-(a&b);case'NOR':return 1-(a|b);case'XOR':return a^b}}
+function updateLab(){let g=document.getElementById('gate').value,a=+document.getElementById('a').checked,b=+document.getElementById('b').checked;document.getElementById('bwrap').style.display=g==='NOT'?'none':'flex';document.getElementById('out').textContent='Y = '+calc(g,a,b);document.getElementById('explain').textContent=descriptions[g];let rows='';for(let x=0;x<=1;x++)for(let y=0;y<=1;y++){if(g==='NOT'&&y===1)continue;rows+=`<tr><td>${x}</td><td>${g==='NOT'?'—':y}</td><td>${calc(g,x,y)}</td></tr>`}document.getElementById('truth').innerHTML=rows}
+updateLab();
+</script></body></html>
